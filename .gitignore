@@ -1,0 +1,11 @@
+node_modules
+.next
+out
+*.tsbuildinfo
+next-env.d.ts
+.env*
+
+# исходники моделей (Tripo); на сайте — сжатые версии из public/models (npm run optimize-models)
+/models
+# исходники звуков, на сайте не используются
+/public/sfx/swoosh *.mp3
