@@ -1,0 +1,5 @@
+:HL["/volta-lending/_next/static/chunks/3k3v6o06pgvxe.css","style"]
+:HL["/volta-lending/_next/static/chunks/2gfuzri0xapnu.css","style"]
+2:[["children",{"s":"__PAGE__","h":160}]]
+1:[["children",{"s":"/_not-found","h":96,"c":"$Q2"}]]
+0:{"b":"mWabASin4O0zyEw3OA5vM","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
